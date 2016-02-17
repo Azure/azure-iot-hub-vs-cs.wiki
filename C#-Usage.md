@@ -23,7 +23,7 @@ For your convenience, the Azure IoT Hub Connected Service has inserted the `devi
 
 ## Verifying Connectivity and Messages
 
-In order to verify your devices connectivity, you can use a too called _IoT-Hub Explorer_. This is a cross-platform CLI tool based on Node.js. If Node.js is not installed on your system you should install it now https://nodejs.org/en/download/.
+In order to verify your devices connectivity, you can use a tool called _IoT-Hub Explorer_. This is a cross-platform CLI tool based on Node.js. If Node.js is not installed on your system you should install it now https://nodejs.org/en/download/.
 
 Then, get the tool via npm:
 > npm install -g iothub-explorer@latest
