@@ -38,7 +38,9 @@ Navigate to the IoT Hub properties and click "Devices":
 
 ![](https://raw.githubusercontent.com/wiki/Azure/azure-iot-hub-vs-cs/images/myawesomehub.png)
 
-Now select the desired device from the list and collect its Id and Primary Key -- paste this information in the other two fields in the form.
+Note the name of your IoT Hub -- this is the string that will go to the "Azure IoT Hub Hostname" field.
+
+Now select the desired device from the list and collect its Id and Primary Key -- paste this information in the other two fields in the form:
 
 ![](https://raw.githubusercontent.com/wiki/Azure/azure-iot-hub-vs-cs/images/DeviceId.PNG)
 
