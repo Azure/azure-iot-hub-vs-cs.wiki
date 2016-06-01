@@ -32,7 +32,17 @@ You will be prompted to reboot your device:
 
 After your device reboots, reload the page and fill out the TPM configuration tab for logical device id 0 (TPM supports storing multiple independent Azure identities, and you can always add additional identities later)
 
-You can get the device from the Azure Portal. The filled out tab will look like this:
+You can get the device properties from the [Azure Portal](https://portal.azure.com). 
+
+Navigate to the IoT Hub properties and click "Devices":
+
+![](https://raw.githubusercontent.com/wiki/Azure/azure-iot-hub-vs-cs/images/myawesomehub.png)
+
+Now select the desired device from the list and collect its Id and Primary Key -- paste this information in the other two fields in the form.
+
+![](https://raw.githubusercontent.com/wiki/Azure/azure-iot-hub-vs-cs/images/DeviceId.PNG)
+
+The filled out tab will look like this:
 
 ![Reboot Prompt](https://raw.githubusercontent.com/wiki/Azure/azure-iot-hub-vs-cs/images/4-filled-out-form.PNG)
 
