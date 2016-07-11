@@ -22,7 +22,7 @@ IoT Hub creation can fail due to following reasons:
 
 2. You already have a free instance of IoT Hub in your subscription. The IoT Dashboard will only create F1 (Free) instances.
 
-3. The name of the chosen IoT Hub is not globally unique. The name of the IoT Hub must be globally unique, therefore you will likely not be able to create an IoT Hub with a common name like "test" or "foobar".
+3. The name of the chosen IoT Hub is not globally unique. The name of the IoT Hub must be globally unique, so if you've picked a common name like "test" or "testhub" chances are it's already taken by someone else.
 
 ##Troubleshooting Device Creation
 
